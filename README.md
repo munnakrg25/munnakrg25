@@ -10,11 +10,6 @@
 
 [Portfolio](https://yourwebsite.com)
 
-[LinkedIn](https://linkedin.com/in/yourprofile)
-
-[LeetCode](https://leetcode.com/yourname)
-
-[Portfolio](https://yourwebsite.com)
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,git,github,mysql,vscode,tensorflow,pytorch" />
