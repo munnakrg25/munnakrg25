@@ -1,42 +1,32 @@
+# Hi there 👋 I'm Munna Kumar
 
+### AI Engineer & Full Stack Developer
 
-<div align="center">
+Building intelligent AI applications and modern web solutions.
 
-# 👋 Hi there! I'm Munna Kumar
+## 🚀 Tech Stack
 
-### AI Engineer • Full Stack Developer • Machine Learning Enthusiast
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
 
-<p>
-  <a href="https://github.com/munnakrg25">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/munna-kumar-57b115385/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+## 🌐 Connect with me
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning;Full+Stack+Developer;Python+%7C+React+%7C+Django;Always+Learning+New+Things"/>
+Portfolio | LinkedIn | Twitter | LeetCode | Gmail
 
-</div>
+## 📊 GitHub Stats
 
----
+<!-- github-readme-stats -->
 
-## 🧠 About Me
+## 🔥 GitHub Streak
 
-🎓 Final Year Computer Science Student
+<!-- streak stats -->
 
-🤖 Passionate about Artificial Intelligence & Machine Learning
+## 🏆 GitHub Trophy
 
-💻 Building Full Stack Web Applications using Django & React
+<!-- trophies -->
 
-📚 Currently learning Deep Learning and Generative AI
+## 💻 Most Used Languages
 
-🚀 Goal: Become an AI Engineer
-
----
-
-## 🛠 Tech Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,react,django,js,html,css,git,github,vscode,mysql" />
-</p>
+<!-- top languages -->
