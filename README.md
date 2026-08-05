@@ -1,83 +1,95 @@
 <h1 align="center">Hi 👋, I'm Munna Kumar</h1>
-<h3 align="center">Aspiring AI/ML Engineer | Full Stack Developer | Open Source Learner</h3>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
+  <a href="https://your-portfolio-link.vercel.app">
+    <img src="https://img.shields.io/badge/My%20Portfolio-000?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/yourusername">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/yourusername">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://x.com/yourusername">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
 </p>
 
-<p align="center">
-  <a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://leetcode.com/YOUR_LEETCODE"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+---
+
+## About me 🧠
+
+Computer Science undergraduate passionate about **Artificial Intelligence, Machine Learning, Full Stack Development, and Data Structures & Algorithms**.
+
+I enjoy building practical projects using **Python, Django, React, JavaScript, SQL, HTML, and CSS**, while continuously improving my problem-solving skills through coding challenges and real-world development.
+
+Currently focused on:
+- Building AI/ML projects
+- Developing modern full-stack web applications
+- Solving LeetCode problems
+- Contributing to open-source and learning new technologies
+
+Let's Connect 🤝
 
 ---
 
-# 👨‍💻 About Me
+## Technologies & Tools 💻
 
-🎓 B.Tech Computer Science Engineering Student
+<table>
+<tr>
+<td valign="top" width="50%">
 
-💻 Passionate about AI/ML, Python and Full Stack Development.
-
-🚀 Currently learning:
-- Machine Learning
-- Deep Learning
-- Django REST Framework
-- React.js
-- Data Structures & Algorithms
-
-🌱 Looking for AI/ML & Software Development Internship opportunities.
-
-⚡ Love solving coding problems on LeetCode and building real-world projects.
-
----
-
-# 🚀 Tech Stack
-
-### Programming Languages
+### Front-End Development 🎨
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,java" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
 </p>
 
-### Frontend
+</td>
+
+<td valign="top" width="50%">
+
+### Back-End Development ⚙️
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,tailwind" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square"/>
 </p>
 
-### Backend
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+### Databases 🗄️
 
 <p>
-<img src="https://skillicons.dev/icons?i=django,nodejs,express" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
 </p>
 
-### Database
+</td>
+
+<td valign="top">
+
+### Others 🛠️
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,postgresql" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
 </p>
 
-### AI / ML
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
-</p>
-
----
-
-
----
-
-<h3 align="center">
-⭐ Thanks for visiting my profile! ⭐
-</h3>
+</td>
+</tr>
+</table>
