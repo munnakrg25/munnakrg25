@@ -21,6 +21,7 @@ I'm currently preparing actively for placements, sharpening my problem-solving t
 
 - 🔭 Currently building full-stack apps with **Django, React & PostgreSQL**
 - 🌱 Learning and practicing **Machine Learning** with Scikit-learn, NumPy & Pandas
+- 📚 Currently exploring **Deep Learning, TensorFlow & Generative AI**
 - 💡 Core subjects: DSA, OOP, DBMS, Operating Systems, Computer Networks
 - 📍 Based in Meerut, Uttar Pradesh
 - 📄 [Download my Resume](https://munnakrg25.github.io/Munna_Resume.pdf)
@@ -70,6 +71,9 @@ Let's Connect 🤝
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=flat-square&logo=tensorflow&logoColor=white)
+![GenAI](https://img.shields.io/badge/Generative%20AI-10A37F?style=flat-square&logo=openai&logoColor=white)
 
 </td>
 </tr>
@@ -95,10 +99,7 @@ Let's Connect 🤝
 </tr>
 </table>
 
----
 
-
----
 
 <div align="center">
 
